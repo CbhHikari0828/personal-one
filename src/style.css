@@ -1,0 +1,75 @@
+﻿:root {
+  color: white;
+  font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #4599e2 url('/range.png') center top / auto 70vh no-repeat;
+}
+main { position: fixed; inset: 0; }
+canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+
+.time, .preset {
+  display: flex;
+  align-items: center;
+}
+.time {
+  --edge: clamp(16px, 3.5vmin, 42px);
+  position: absolute;
+  right: max(var(--edge), env(safe-area-inset-right));
+  bottom: max(var(--edge), env(safe-area-inset-bottom));
+  border-radius: 32px;
+  background: rgba(16, 38, 51, .44);
+  backdrop-filter: blur(10px);
+  box-shadow: inset 0 0 0 1px #ffffff40, 0 2px 12px #12243114;
+  text-shadow: 0 1px 4px #0a263f6b;
+}
+.preset {
+  justify-content: center;
+  gap: 9px;
+  min-width: 64px;
+  font-size: 14px;
+  letter-spacing: .12em;
+}
+svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+button {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  width: 44px;
+  height: 44px;
+  background: transparent;
+  color: inherit;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background .2s;
+}
+button svg { width: 17px; height: 17px; stroke-width: 1.9; }
+@media (hover: hover) {
+  button:hover { background: #ffffff25; }
+}
+button:focus-visible { outline: 2px solid white; outline-offset: -3px; }
+button:active { background: #ffffff40; }
+#trouble {
+  position: absolute;
+  left: 50%;
+  top: 70%;
+  transform: translate(-50%,-50%);
+  background: #113b60aa;
+  padding: 16px;
+  border-radius: 8px;
+}
+

@@ -1,0 +1,5 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><g fill="#fff">
+<path id="p" d="M24 21C18 16 15 7 22 2L24 6 26 2C33 7 30 16 24 21Z"/>
+<use href="#p" transform="rotate(72 24 24)"/><use href="#p" transform="rotate(144 24 24)"/>
+<use href="#p" transform="rotate(216 24 24)"/><use href="#p" transform="rotate(288 24 24)"/>
+<circle cx="24" cy="24" r="1.6"/></g></svg>

@@ -1,0 +1,20 @@
+{
+  "name": "haru-loop",
+  "version": "1.0.0",
+  "description": "Wind Over Spring Fields - an endless Three.js chase through a flowering valley",
+  "scripts": {
+    "dev": "vite --host localhost",
+    "build": "vite build && node scripts/portable.mjs",
+    "preview": "vite preview",
+    "test": "node scripts/smoke.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0",
+    "vite": "^8.4.2"
+  },
+  "private": true
+}
